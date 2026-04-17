@@ -1,0 +1,1 @@
+# TODO: Push to main\n\n## Steps\n- [x] Plan confirmed\n- [ ] Stage/commit client1.c\n- [ ] Checkout/pull main\n- [ ] Merge test\n- [ ] Push origin/main\n- [ ] Cleanup test branch\n- [ ] Verify\n\nProgress tracked here.
